@@ -1,10 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-still.webp">
-  <img src="assets/header.webp" width="100%" alt="Full-stack and mobile developer. A 3D scene of a phone app, a code editor on glass and a circuit board, with signals running between them.">
+  <img src="assets/header.webp" width="100%" alt="I explore tech for the fun of it. A glowing ball bounces across a dark field of keys, leaving a trail of colour and revealing hidden symbols. Sliding faintly below: Flutter, Dart, React, TypeScript, JavaScript, Go, PHP and Laravel.">
 </picture>
-
-**Mobile:** Flutter, Dart<br>
-**Web:** React, TypeScript, JavaScript<br>
-**Backend:** Go, PHP, Laravel
 
 [Follow me on X](https://x.com/godfreddigod_)
