@@ -5,5 +5,5 @@
 </picture>
 </a>
 
-[Play with the interactive version](https://godfreddigod.github.io)<br>
-[Follow me on X](https://x.com/godfreddigod_)
+<a href="https://godfreddigod.github.io"><img src="assets/btn-play.svg" height="48" alt="Play with it"></a>
+<a href="https://x.com/godfreddigod_"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-x-dark.svg"><img src="assets/btn-x-light.svg" height="48" alt="Follow me on X"></picture></a>
