@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Godfred D. Afenyadzu, full-stack and mobile developer. Three floating layers show a phone app, a browser window and a circuit board, with signals passing between them.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/header-still.webp">
+  <img src="assets/header.webp" width="100%" alt="Full-stack and mobile developer. A 3D scene of a phone app, a code editor on glass and a circuit board, with signals running between them.">
 </picture>
 
 **Mobile:** Flutter, Dart<br>
